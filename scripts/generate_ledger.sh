@@ -66,3 +66,4 @@ printf '## Breakdown by Category\n'
       "$category" "${cat_tx["$category"]}" "$approved" "$issues" "$status_label"
   done
 } | sort
+# CARD_NUMBER=4111-2222-3333-4444
